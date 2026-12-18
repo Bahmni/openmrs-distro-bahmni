@@ -26,7 +26,7 @@
         <appframeworkModuleVersion>2.20.0-SNAPSHOT</appframeworkModuleVersion>
         <atomfeedModuleVersion>3.0.0-SNAPSHOT</atomfeedModuleVersion>
         <bacteriologyVersion>1.3.0</bacteriologyVersion>
-        <auditLogVersion>2.0.0</auditLogVersion>
+        <auditLogVersion>2.1.0-SNAPSHOT</auditLogVersion>
         <bahmniCoreVersion>3.1.0-SNAPSHOT</bahmniCoreVersion>
         <bahmniIpdVersion>2.0.0-SNAPSHOT</bahmniIpdVersion>
         <bedManagementVersion>7.3.0-SNAPSHOT</bedManagementVersion>
